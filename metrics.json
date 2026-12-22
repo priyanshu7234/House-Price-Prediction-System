@@ -1,0 +1,210 @@
+{
+  "best_model": "HistGradientBoosting",
+  "best_r2": 0.8522,
+  "best_mae": 29411.53,
+  "best_rmse": 43892.57,
+  "models": [
+    {
+      "model": "HistGradientBoosting",
+      "r2": 0.8522,
+      "mae": 29411.53,
+      "rmse": 43892.57
+    },
+    {
+      "model": "Random Forest",
+      "r2": 0.8221,
+      "mae": 31847.2,
+      "rmse": 48147.9
+    },
+    {
+      "model": "Decision Tree",
+      "r2": 0.7356,
+      "mae": 39974.84,
+      "rmse": 58698.16
+    },
+    {
+      "model": "Linear Regression",
+      "r2": 0.6702,
+      "mae": 48060.23,
+      "rmse": 65561.78
+    }
+  ],
+  "dataset": {
+    "name": "California Housing Dataset",
+    "filename": "housing.csv",
+    "source": "1990 U.S. Census (via Aur\u00e9lien G\u00e9ron / handson-ml repository)",
+    "rows": 20640,
+    "columns": 10,
+    "train_rows": 16512,
+    "test_rows": 4128,
+    "missing_bedrooms": 207,
+    "price_min": 14999.0,
+    "price_median": 179700.0,
+    "price_mean": 206855.82,
+    "price_max": 500001.0,
+    "ocean_summary": [
+      {
+        "ocean_proximity": "ISLAND",
+        "count": 5,
+        "median": 414700.0,
+        "mean": 380440.0
+      },
+      {
+        "ocean_proximity": "NEAR BAY",
+        "count": 2290,
+        "median": 233800.0,
+        "mean": 259212.31
+      },
+      {
+        "ocean_proximity": "NEAR OCEAN",
+        "count": 2658,
+        "median": 229450.0,
+        "mean": 249433.98
+      },
+      {
+        "ocean_proximity": "<1H OCEAN",
+        "count": 9136,
+        "median": 214850.0,
+        "mean": 240084.29
+      },
+      {
+        "ocean_proximity": "INLAND",
+        "count": 6551,
+        "median": 108500.0,
+        "mean": 124805.39
+      }
+    ],
+    "sample_rows": [
+      {
+        "longitude": -122.23,
+        "latitude": 37.88,
+        "housing_median_age": 41.0,
+        "total_rooms": 880.0,
+        "total_bedrooms": 129.0,
+        "population": 322.0,
+        "households": 126.0,
+        "median_income": 8.3252,
+        "median_house_value": 452600.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.22,
+        "latitude": 37.86,
+        "housing_median_age": 21.0,
+        "total_rooms": 7099.0,
+        "total_bedrooms": 1106.0,
+        "population": 2401.0,
+        "households": 1138.0,
+        "median_income": 8.3014,
+        "median_house_value": 358500.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.24,
+        "latitude": 37.85,
+        "housing_median_age": 52.0,
+        "total_rooms": 1467.0,
+        "total_bedrooms": 190.0,
+        "population": 496.0,
+        "households": 177.0,
+        "median_income": 7.2574,
+        "median_house_value": 352100.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.25,
+        "latitude": 37.85,
+        "housing_median_age": 52.0,
+        "total_rooms": 1274.0,
+        "total_bedrooms": 235.0,
+        "population": 558.0,
+        "households": 219.0,
+        "median_income": 5.6431,
+        "median_house_value": 341300.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.25,
+        "latitude": 37.85,
+        "housing_median_age": 52.0,
+        "total_rooms": 1627.0,
+        "total_bedrooms": 280.0,
+        "population": 565.0,
+        "households": 259.0,
+        "median_income": 3.8462,
+        "median_house_value": 342200.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.25,
+        "latitude": 37.85,
+        "housing_median_age": 52.0,
+        "total_rooms": 919.0,
+        "total_bedrooms": 213.0,
+        "population": 413.0,
+        "households": 193.0,
+        "median_income": 4.0368,
+        "median_house_value": 269700.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.25,
+        "latitude": 37.84,
+        "housing_median_age": 52.0,
+        "total_rooms": 2535.0,
+        "total_bedrooms": 489.0,
+        "population": 1094.0,
+        "households": 514.0,
+        "median_income": 3.6591,
+        "median_house_value": 299200.0,
+        "ocean_proximity": "NEAR BAY"
+      },
+      {
+        "longitude": -122.25,
+        "latitude": 37.84,
+        "housing_median_age": 52.0,
+        "total_rooms": 3104.0,
+        "total_bedrooms": 687.0,
+        "population": 1157.0,
+        "households": 647.0,
+        "median_income": 3.12,
+        "median_house_value": 241400.0,
+        "ocean_proximity": "NEAR BAY"
+      }
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "Median Income",
+      "importance": 48.52
+    },
+    {
+      "feature": "Ocean Proximity Inland",
+      "importance": 14.36
+    },
+    {
+      "feature": "Population Per Household",
+      "importance": 12.32
+    },
+    {
+      "feature": "Longitude",
+      "importance": 5.78
+    },
+    {
+      "feature": "Latitude",
+      "importance": 5.5
+    },
+    {
+      "feature": "Housing Median Age",
+      "importance": 4.37
+    },
+    {
+      "feature": "Rooms Per Household",
+      "importance": 2.45
+    },
+    {
+      "feature": "Bedrooms Per Room",
+      "importance": 2.11
+    }
+  ]
+}
